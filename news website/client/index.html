@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HSRNEWS - Home</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f9fa;
+      color: #333;
+    }
+
+    header {
+      background-color: #004080;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    nav a {
+      margin-left: 20px;
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .hero {
+      background: url('assets/images/news-banner.jpg') center/cover no-repeat;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+    }
+
+    .hero h1 {
+      font-size: 48px;
+    }
+
+    .news-section {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .news-card {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+    }
+
+    .news-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .news-card .content {
+      padding: 15px;
+    }
+
+    .news-card h3 {
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      background-color: #004080;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo">HSRNEWS</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">News</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+      <a href="#">Login</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Welcome to HSRNEWS</h1>
+  </section>
+
+  <section class="news-section">
+    <h2>Latest Headlines</h2>
+    <div class="news-grid">
+      <div class="news-card">
+        <img src="assets/images/news1.jpg" alt="News 1">
+        <div class="content">
+          <h3>Breaking News Title</h3>
+          <p>Short summary of the news article goes here for readers.</p>
+        </div>
+      </div>
+      <div class="news-card">
+        <img src="assets/images/news2.jpg" alt="News 2">
+        <div class="content">
+          <h3>Politics Today</h3>
+          <p>Coverage on current political events and debates happening now.</p>
+        </div>
+      </div>
+      <div class="news-card">
+        <img src="assets/images/news3.jpg" alt="News 3">
+        <div class="content">
+          <h3>Sports Highlights</h3>
+          <p>Get the latest scores and sports updates from around the world.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 HSRNEWS. All rights reserved.
+  </footer>
+</body>
+
+</html>
